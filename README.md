@@ -88,23 +88,22 @@ Built performance-focused client websites for US/UK businesses using React, Node
 </div>
 
 ---
-
-## 📂 Featured Projects
-
 <div align="center">
 
 <a href="https://github.com/owaisrafiq05/Interra-AI-Powered-Mock-Interview-Platform">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=owaisrafiq05&repo=Interra-AI-Powered-Mock-Interview-Platform&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="Interra - AI Powered Mock Interview Platform"/>
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=owaisrafiq05&repo=Interra-AI-Powered-Mock-Interview-Platform&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="Interra - AI Powered Mock Interview Platform"/>
 </a>
+
 <a href="https://github.com/owaisrafiq05/Appointment-Booking-Agent-VAPI">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=owaisrafiq05&repo=Appointment-Booking-Agent-VAPI&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="Appointment Booking Agent - VAPI"/>
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=owaisrafiq05&repo=Appointment-Booking-Agent-VAPI&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="Appointment Booking Agent - VAPI"/>
 </a>
 
 <a href="https://github.com/owaisrafiq05/ActionPulseAI-Autonomous-Content-to-Action-Agent">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=owaisrafiq05&repo=ActionPulseAI-Autonomous-Content-to-Action-Agent&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="ActionPulseAI - Autonomous Content-to-Action Agent"/>
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=owaisrafiq05&repo=ActionPulseAI-Autonomous-Content-to-Action-Agent&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="ActionPulseAI - Autonomous Content-to-Action Agent"/>
 </a>
-<a href="https://github.com/owaisrafiq05/Developers-Day-2025-Frontend">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=owaisrafiq05&repo=Developers-Day-2025-Frontend&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="Developers Day 2025 Frontend"/>
+
+<a href="https://github.com/owaisrafiq05/Pingy-AI-Agent-Mobile-Notifier">
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=owaisrafiq05&repo=Pingy-AI-Agent-Mobile-Notifier&theme=gruvbox&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0&border_color=2A2A2A" alt="Pingy-AI-Agent-Mobile-Notifier"/>
 </a>
 
 </div>
@@ -217,15 +216,15 @@ Built performance-focused client websites for US/UK businesses using React, Node
 - **Intermediate (Pre-Engineering)**, Aga Khan Higher Secondary School — Grade A, Bronze Medalist AMO 2023, Global Finalist IMO 2023
 
 ---
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=owaisrafiq05&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=owaisrafiq05&hide_border=true&background=0D0D0D&border=2A2A2A&stroke=2A2A2A&ring=FF7A00&fire=FF7A00&currStreakNum=E0E0E0&currStreakLabel=FF7A00&sideNums=E0E0E0&sideLabels=E0E0E0&dates=8B8B8B" alt="GitHub Streak"/>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=owaisrafiq05&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D0D0D&title_color=FF7A00&icon_color=FF7A00&text_color=E0E0E0" alt="Owais Rafiq's GitHub Stats"/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=owaisrafiq05&hide_border=true&bg_color=0D0D0D&title_color=FF7A00&text_color=E0E0E0&layout=compact" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=owaisrafiq05&hide_border=true&background=0D0D0D&border=2A2A2A&stroke=2A2A2A&ring=FF7A00&fire=FF7A00&currStreakNum=E0E0E0&currStreakLabel=FF7A00&sideNums=E0E0E0&sideLabels=E0E0E0&dates=8B8B8B" alt="Owais Rafiq's GitHub Streak"/>
+
+<img width="60%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=owaisrafiq05&hide_border=true&bg_color=0D0D0D&title_color=FF7A00&text_color=E0E0E0&layout=compact" alt="Top Languages"/>
 
 </div>
 
