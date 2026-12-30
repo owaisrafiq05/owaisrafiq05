@@ -1,7 +1,7 @@
 <div align="center">
 <h3>AI Full-Stack Engineer&nbsp;·&nbsp;DevOps &amp; Cloud&nbsp;·&nbsp;15+ National Hackathon Winner 🏆</h3>
 
-[![ImagineArt Top 50 Certified](https://oss.imagine.art/badge/owaisrafiq05.svg)](https://oss.imagine.art/cert/IA-2026-T50-CB23E827)
+[![ImagineArt Top 10 Founder](https://oss.imagine.art/badge/owaisrafiq05.svg)](https://oss.imagine.art/cert/IA-2026-T50-CB23E827)
 
 <p>I ship production systems for international clients — AI-powered platforms, fintech infrastructure<br/>handling $30K+/day, and cloud-native deployments — and I win hackathons doing it.<br/>Currently full-time available for freelance work on Upwork.</p>
 
